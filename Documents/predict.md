@@ -1,0 +1,3 @@
+This method is pretty simple and assumes that fit has already been ran. If it hasn't then it means that the centroids_ vector is empty, so this is leveraged to return (0,0) if that's the case.
+
+The agorithm uses a similar method used to assign centroids in the fit() method. It fist maxes out to the OS max, then keeps track of the best index. It goes through all centroids, finds the smallest distance, then returns that smallest distance.
